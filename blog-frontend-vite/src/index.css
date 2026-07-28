@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/* Custom Thin Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b9770e;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #f5b041;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #b9770e transparent;
+}
